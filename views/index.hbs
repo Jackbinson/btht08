@@ -1,0 +1,42 @@
+{{!-- views/index.hbs --}}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+            <h1 class="display-4 mb-4">Trang chủ Bán Hàng</h1>
+            <p class="lead mb-5">Chào mừng đến với hệ thống quản lý sản phẩm.</p>
+            
+            {{#if user}}
+                <div class="alert alert-success">
+                    <h4>Xin chào, {{user.name}}!</h4>
+                    <p>Bạn đang đăng nhập với quyền thành viên.</p>
+                </div>
+            {{else}}
+                <div class="alert alert-warning">
+                    <p>Bạn chưa đăng nhập. Vui lòng đăng nhập để sử dụng đầy đủ tính năng.</p>
+                    <a href="/auth/login" class="btn btn-primary">Đăng nhập ngay</a>
+                </div>
+            {{/if}}
+
+            <div class="row mt-5">
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <h3>Sản phẩm</h3>
+                        <p>Danh sách các sản phẩm mới nhất.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <h3>Danh mục</h3>
+                        <p>Quản lý các loại hàng hóa.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <h3>Dịch vụ</h3>
+                        <p>Các dịch vụ hỗ trợ khách hàng.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

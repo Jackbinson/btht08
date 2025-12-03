@@ -1,0 +1,12 @@
+<nav class="navbar bg-info bg-opacity-25 p-3 rounded mb-3">
+    <a href="/" class="navbar-brand">Trang chủ</a>
+    <div class="ms-auto">
+        {{#if user}}
+            <span>Xin chào, {{user.username}}</span>
+            <a href="/auth/logout" class="btn btn-sm btn-danger ms-2">Đăng xuất</a>
+        {{else}}
+            <a href="/auth/login" class="btn btn-sm btn-primary">Đăng nhập</a>
+            <a href="/auth/register" class="btn btn-sm btn-success">Đăng ký</a>
+        {{/if}}
+    </div>
+</nav>
